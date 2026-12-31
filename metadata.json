@@ -1,0 +1,6 @@
+{
+  "name": "Bestie: The Photo Collection",
+  "description": "A playful, heartfelt 3D friendship scrapbook photo book with soft pink, lilac, and cream pages, sticker accents, and tactile page-flip animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
